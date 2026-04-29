@@ -503,7 +503,6 @@ For issues or suggestions | Sorunlar veya öneriler için:
 ---
 
 **Created by** | **Tarafından Oluşturuldu**: Kallius  
-**License** | **Lisans**: MIT  
 **Version** | **Sürüm**: 1.0.0
 
 ---
